@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task Manager Pro - Vanilla JS Edition</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="light-mode">
+  <div class="container">
+    
+    <!-- Header -->
+    <header class="header">
+      <div class="header-top">
+        <h1>Task Manager Pro</h1>
+        <button id="dark-mode-toggle" class="btn-toggle">
+          <span class="icon">🌙</span>
+          <span class="label">Dark</span>
+        </button>
+      </div>
+      
+      <!-- Daily Quote Section -->
+      <div class="quote-card" id="quote-card">
+        <p class="quote-text" id="quote-text">Loading inspirational quote...</p>
+        <p class="quote-author" id="quote-author"></p>
+      </div>
+    </header>
+
+    <!-- Statistics Cards -->
+    <section class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-number" id="total-count">0</div>
+        <div class="stat-label">Total Tasks</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number stat-active" id="active-count">0</div>
+        <div class="stat-label">Active</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number stat-completed" id="completed-count">0</div>
+        <div class="stat-label">Completed</div>
+      </div>
+    </section>
+
+    <!-- Add Task Form -->
+    <form id="task-form" class="task-form">
+      <input 
+        type="text" 
+        id="task-input" 
+        class="task-input" 
+        placeholder="What needs to be done?"
+        autocomplete="off"
+      >
+      <button type="submit" class="btn-add">Add Task</button>
+    </form>
+
+    <!-- Filter Buttons -->
+    <div class="filter-buttons">
+      <button class="btn-filter active" data-filter="all">All</button>
+      <button class="btn-filter" data-filter="active">Active</button>
+      <button class="btn-filter" data-filter="completed">Completed</button>
+    </div>
+
+    <!-- Task List -->
+    <div id="task-list" class="task-list">
+      <!-- Tasks will be dynamically rendered here -->
+    </div>
+
+    <!-- Empty State (hidden by default) -->
+    <div id="empty-state" class="empty-state hidden">
+      <p class="empty-message">📝 No tasks yet. Add one above!</p>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>💡 Concepts demonstrated: ES6+ syntax, DOM manipulation, localStorage, async/await, array methods</p>
+      <p>Built as part of the JavaScript Developer's Handbook capstone project</p>
+    </footer>
+  </div>
+
+  <!-- Load JavaScript -->
+  <script src="app.js"></script>
+</body>
+</html>
